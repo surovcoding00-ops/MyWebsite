@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A practical endgame study on zugzwang, rook manoeuvres, and creative chess.">
+    <title>Imagination in the endgame | Sourav Bhattacharjee</title>
+    <link rel="stylesheet" href="../../../css/style.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="header-inner">
+            <a class="brand" href="../../../index.html">Sourav Bhattacharjee<span class="brand-mark">.</span></a>
+            <nav class="site-nav" aria-label="Main navigation">
+                <a href="../../../about.html">About</a>
+                <a href="../../../projects.html">Projects</a>
+                <a href="../../../chess.html" aria-current="page">Chess</a>
+                <a href="../../../contact.html">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="page-main journal-main">
+        <p class="eyebrow">Chess study</p>
+        <h1 class="page-title">Imagination in the <span>endgame</span></h1>
+        <p class="page-intro">A practical endgame study on zugzwang, rook manoeuvres, and finding creative ways to make progress in an imbalanced position.</p>
+
+        <article class="journal-card article-detail">
+            <div class="article-meta"><span>10 minute read</span><time datetime="2026-12-01">December 1, 2026</time></div>
+            <div class="article-body">
+                <p>
+                    Having good endgame technique is essential for winning games and defending many difficult positions. Despite the lack of pieces, 
+                    many endings tend to be complicated, especially when material or strategic imbalances are involved. In these kinds of imbalanced positions, 
+                    both players often have opportunities to pose difficult practical questions which induce their opponents to make inaccuracies or mistakes, 
+                    and very often they do! Strong players are able to consistently capitalize on these mistakes with their creative and imaginative play 
+                    and squeeze out wins.
+                </p>
+                <p>
+                    Recently, I had one such imbalanced ending in an online blitz game which had some beautiful instructive ideas which I will share in this 
+                    article. After a complicated accelerated dragon middlegame, I (with the white pieces) managed to win an exchange for the cost of a pawn and 
+                    traded some material to get into the following ending.
+                </p>
+                <img src="position1.png" alt="Game position after 44.Rh5">
+                <p>Game position after <b style="color:black;">44.Rh5</b></p>
+                <p>
+                    Putting the above position into Stockfish 19 yields an evaluation of about +0.25 (almost equal). One may observe that white cannot easily make 
+                    progress in this position since it is not possible to create a passed pawn without allowing black to push his own passed h-pawn. Black realizing 
+                    this decided in the game that there was no harm in playing the intuitive looking move <b style="color:black;">44...h3??</b> (instead <b style="color:black;">44...Kh3!</b> is the only move in the position 
+                    which preserves the balance). After all there should be no harm in moving the pawn is one step closer to promotion. Right?
+                </p>
+                <img src="position2.png" alt="Game position after 44...h3??">
+                <p>Game position after <b style="color:black;">44...h3??</b></p>
+                <p>
+                    On first glance, the game move does not seem to raise any red flags. Namely, everything in the black position is defended and white does not seem to 
+                    have any obvious threats. However, upon closer inspection, one might observe that black actually faces some issues. Firstly, the black king is almost 
+                    stuck in the bottom right corner of the board and might not be able to escape easily, especially now that the h3 square is occupied by his own pawn. 
+                    Secondly, black’s light square bishop is stuck to the defense of the e6 pawn (and possibly in some variations also the h3 pawn). One observes then 
+                    that black does not have many moves. For an experienced chess player this should immediately raise alarm bells about a powerful technique which 
+                    becomes possible in  such positions, namely zugzwang! 
+                </p>
+                <img src="position3.png" alt="Game position after 49.Kf3!">
+                <p>Game position after <b style="color:black;">49.Kf3!</b></p>
+                <p>
+                    With a bit of imagination White might observe that if the rook was present on e1 instead of h5 and it was black to move, that black would have no 
+                    remaining king moves and no good squares to move the bishop since all squares would give up the e6 pawn. So a logical plan for white would be to 
+                    manouver their rook there. So how can white execute this? First he must ensure that Black’s king cannot escape the h-file with <b style="color:black;">45.Kf2!</b> 
+                    (<b style="color:black;">45.Rg5</b> with the same idea also works) <b style="color:black;">45...Be4</b> <b style="color:black;">46.Re5</b> <b style="color:black;">Bf5</b> <b style="color:black;">47.Re3!</b> cleverly wasting a move  <b style="color:black;">47...Bg4</b> [<b style="color:black;">47...Kh1</b> <b style="color:black;">48.Kg3!</b> and there is no good way 
+                    to stop the imminent <b style="color:black;">49.Re1</b> with checkmate] <b style="color:black;">48.Re1</b> <b style="color:black;">Bf5</b> <b style="color:black;">49.Kf3!</b> and White has achieved the zugzwang!
+                </p>
+                <p>
+                    Black is in Zugzwang and will be forced to give up the e6 pawn. <b style="color:black;">49...Bd3</b> is a good final try but to no avail, since after <b style="color:black;">50.Rxe6</b> <b style="color:black;">Kg1</b> <b style="color:black;">51.Re1+</b> 
+                    <b style="color:black;">Bf1</b> <b style="color:black;">52.Kg3</b> <b style="color:black;">h2</b> <b style="color:black;">53.Rxf1+!</b> <b style="color:black;">Kxf1</b> <b style="color:black;">54.Kxh2</b> the f-pawn decides the game.
+                </p>
+                <p><b style="color:black;">An alternative defensive idea</b></p>
+                <p>
+                    Black may also try to defend the e6 pawn by standing on the a2-g8 diagonal, for instance with <b style="color:black;">45...Bd3</b>. 
+                </p>
+                <img src="position4.png" alt="Game position after 45...Bd3">
+                <p>Game position after <b style="color:black;">45...Bd3</b></p>
+                <p>
+                    Now White can proceed with a slightly different idea, namely to bring the rook to d2 and play <b style="color:black;">Kf3+</b> followed by <b style="color:black;">Kg3</b> and a similar mating idea on 
+                    the first rank. White can proceed, for instance, with <b style="color:black;">46.Re5</b> <b style="color:black;">Bc4</b> <b style="color:black;">47.Re1</b> <b style="color:black;">Bd5</b> <b style="color:black;">48.Re2</b> <b style="color:black;">Bc4</b> <b style="color:black;">49.Rd2!</b> 
+                </p>
+                <img src="position5.png" alt="Game position after 49.Rd2!">
+                <p>Game position after <b style="color:black;">49.Rd2!</b></p>
+                <p>
+                    The threat now is clearly to play <b style="color:black;">Kf3</b> on the next move, so Black must play <b style="color:black;">49...Bd5</b> But now White wins with the move <b style="color:black;">50.f5!</b>
+                </p>
+                <img src="position6.png" alt="Game position after 50.f5!">
+                <p>Game position after <b style="color:black;">50.f5!</b></p>
+                <p>
+                    In the game I did not manage to find this idea (it seems that I have a lot of endgame training to do!), 
+                    although I did manage to win the game in a time scramble after 76 moves. Still, I found this ending to be very instructive 
+                    and a good example of how imagination and creativity can be used to win in the endgame.
+                </p>
+            </div>
+        </article>
+        <a class="text-link article-return" href="../../../chess.html">&larr; Back to chess articles</a>
+    </main>
+
+    <footer class="site-footer">
+        <p>Made as a fun hobby project in collaboration with Copilot.<span aria-hidden="true">&middot;</span> &copy; 2026 Sourav Bhattacharjee</p>
+    </footer>
+</body>
+</html>

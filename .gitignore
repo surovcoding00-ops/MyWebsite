@@ -1,1 +1,7 @@
 chess/
+!personal-website/chess/
+!personal-website/chess/articles/
+!personal-website/chess/articles/*/
+!personal-website/chess/articles/*/*
+personal-website/chess/articles/*/*.rtf
+personal-website/chess/articles/*/*.png
