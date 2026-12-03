@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" role="img" aria-labelledby="title description">
+  <title id="title">Abstract portrait placeholder</title>
+  <desc id="description">A warm, abstract illustration of a person in front of a soft green background.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e6e8d9"/>
+      <stop offset="1" stop-color="#c5d2c1"/>
+    </linearGradient>
+    <linearGradient id="shirt" x1="0" y1="0" x2="0.9" y2="1">
+      <stop offset="0" stop-color="#486857"/>
+      <stop offset="1" stop-color="#294638"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="1000" fill="url(#background)"/>
+  <circle cx="640" cy="210" r="118" fill="#d3a66d" opacity=".72"/>
+  <path d="M75 1000c23-194 142-315 325-315s304 121 325 315" fill="url(#shirt)"/>
+  <path d="M294 708c28 53 69 84 106 84s78-31 106-84l-32-66H326z" fill="#d5a77f"/>
+  <ellipse cx="400" cy="443" rx="183" ry="225" fill="#e1b992"/>
+  <path d="M220 421c-17-173 75-279 218-279 132 0 201 104 169 264-29-24-53-62-67-104-72 70-176 105-320 119z" fill="#344940"/>
+  <path d="M237 460c13 112 69 204 163 204s150-92 163-204c-49-34-73-79-85-131-68 57-147 87-241 98z" fill="#e1b992"/>
+  <path d="M305 455c18-12 37-12 56 0m78 0c18-12 37-12 56 0" fill="none" stroke="#58453c" stroke-linecap="round" stroke-width="9"/>
+  <path d="M366 557c22 18 47 18 69 0" fill="none" stroke="#9e6554" stroke-linecap="round" stroke-width="8"/>
+  <path d="M294 744c34 58 68 96 106 96s72-38 106-96l-47-58h-118z" fill="#fffefa" opacity=".9"/>
+  <path d="M90 128h133M90 160h78M579 835h126M629 867h76" stroke="#fffefa" stroke-linecap="round" stroke-width="8" opacity=".62"/>
+</svg>
