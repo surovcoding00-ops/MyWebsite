@@ -1,3 +1,3 @@
 # MyWebsite
 
-A website about myself. This is primarily designed to learn how to deploy a website using MS Azure. I have created an initial scaffolding of code.
+This code repo contain the source code for my personal wesite. This is primarily designed to learn how to deploy and maintain a website using MS Azure.
